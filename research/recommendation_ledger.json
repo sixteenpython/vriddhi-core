@@ -5348,7 +5348,918 @@
           ]
         }
       }
+    },
+    {
+      "release_id": "refresh-2026-12-01",
+      "data_through": "2026-12-01",
+      "captured_at": "2026-12-01 21:41",
+      "methodology_version": "2.0",
+      "provenance": "monthly_refresh",
+      "market_prices": {
+        "ADANIENT": 2639.1,
+        "ADANIPORTS": 1854.0,
+        "APOLLOHOSP": 9094.0,
+        "ASIANPAINT": 2546.1,
+        "AXISBANK": 1391.0,
+        "BAJAJ-AUTO": 10550.0,
+        "BAJAJFINSV": 1884.1,
+        "BAJFINANCE": 1097.45,
+        "BEL": 410.65,
+        "BHARTIARTL": 2146.3,
+        "BPCL": 311.5,
+        "BRITANNIA": 4994.8,
+        "CIPLA": 1455.3,
+        "COALINDIA": 390.95,
+        "DRREDDY": 1366.9,
+        "EICHERMOT": 8070.0,
+        "GRASIM": 3239.0,
+        "HCLTECH": 1434.8,
+        "HDFCBANK": 874.3,
+        "HDFCLIFE": 599.55,
+        "HEROMOTOCO": 5732.0,
+        "HINDALCO": 927.3,
+        "HINDUNILVR": 2146.7,
+        "ICICIBANK": 1685.1,
+        "INDUSINDBK": 950.0,
+        "INFY": 1184.4,
+        "ITC": 310.55,
+        "JSWSTEEL": 1332.4,
+        "KOTAKBANK": 511.55,
+        "LT": 4200.0,
+        "M&M": 3500.0,
+        "MARUTI": 13880.0,
+        "NESTLEIND": 1323.8,
+        "NTPC": 335.35,
+        "ONGC": 223.4,
+        "POWERGRID": 279.75,
+        "RELIANCE": 1383.4,
+        "SBILIFE": 1887.0,
+        "SBIN": 1164.5,
+        "SHRIRAMFIN": 939.4,
+        "SUNPHARMA": 1970.0,
+        "TATACONSUM": 1112.2,
+        "TATAMOTORS": 260.85,
+        "TATASTEEL": 165.75,
+        "TCS": 2600.2,
+        "TECHM": 950.5,
+        "TITAN": 4715.0,
+        "TRENT": 3309.0,
+        "ULTRACEMCO": 12817.0,
+        "WIPRO": 193.56
+      },
+      "horizons": {
+        "1": {
+          "recommended": false,
+          "num_stocks": 12,
+          "stocks": [
+            {
+              "ticker": "SUNPHARMA",
+              "weight": 0.15,
+              "current_price": 1970.0,
+              "sector": "Healthcare"
+            },
+            {
+              "ticker": "COALINDIA",
+              "weight": 0.140665634,
+              "current_price": 390.95,
+              "sector": "Energy"
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "weight": 0.1267839455,
+              "current_price": 10550.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "weight": 0.1255969774,
+              "current_price": 2146.3,
+              "sector": "Telecom"
+            },
+            {
+              "ticker": "M&M",
+              "weight": 0.1069534432,
+              "current_price": 3500.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "ICICIBANK",
+              "weight": 0.05,
+              "current_price": 1685.1,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "weight": 0.05,
+              "current_price": 5732.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "TITAN",
+              "weight": 0.05,
+              "current_price": 4715.0,
+              "sector": "Consumer"
+            },
+            {
+              "ticker": "NTPC",
+              "weight": 0.05,
+              "current_price": 335.35,
+              "sector": "Utilities"
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "weight": 0.05,
+              "current_price": 939.4,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "SBIN",
+              "weight": 0.05,
+              "current_price": 1164.5,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HINDALCO",
+              "weight": 0.05,
+              "current_price": 927.3,
+              "sector": "Materials"
+            }
+          ],
+          "actions": [
+            {
+              "ticker": "APOLLOHOSP",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "AXISBANK",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1267839455
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1255969774
+            },
+            {
+              "ticker": "BPCL",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "COALINDIA",
+              "action": "HOLD",
+              "previous_weight": 0.15,
+              "current_weight": 0.140665634
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "HINDALCO",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "ICICIBANK",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "M&M",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1069534432
+            },
+            {
+              "ticker": "NTPC",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SBIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SUNPHARMA",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.15
+            },
+            {
+              "ticker": "TITAN",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            }
+          ]
+        },
+        "2": {
+          "recommended": false,
+          "num_stocks": 12,
+          "stocks": [
+            {
+              "ticker": "SUNPHARMA",
+              "weight": 0.15,
+              "current_price": 1970.0,
+              "sector": "Healthcare"
+            },
+            {
+              "ticker": "COALINDIA",
+              "weight": 0.140665634,
+              "current_price": 390.95,
+              "sector": "Energy"
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "weight": 0.1267839455,
+              "current_price": 10550.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "weight": 0.1255969774,
+              "current_price": 2146.3,
+              "sector": "Telecom"
+            },
+            {
+              "ticker": "M&M",
+              "weight": 0.1069534432,
+              "current_price": 3500.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "ICICIBANK",
+              "weight": 0.05,
+              "current_price": 1685.1,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "weight": 0.05,
+              "current_price": 5732.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "TITAN",
+              "weight": 0.05,
+              "current_price": 4715.0,
+              "sector": "Consumer"
+            },
+            {
+              "ticker": "NTPC",
+              "weight": 0.05,
+              "current_price": 335.35,
+              "sector": "Utilities"
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "weight": 0.05,
+              "current_price": 939.4,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "SBIN",
+              "weight": 0.05,
+              "current_price": 1164.5,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HINDALCO",
+              "weight": 0.05,
+              "current_price": 927.3,
+              "sector": "Materials"
+            }
+          ],
+          "actions": [
+            {
+              "ticker": "APOLLOHOSP",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "AXISBANK",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1267839455
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1255969774
+            },
+            {
+              "ticker": "BPCL",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "COALINDIA",
+              "action": "HOLD",
+              "previous_weight": 0.15,
+              "current_weight": 0.140665634
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "HINDALCO",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "ICICIBANK",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "M&M",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1069534432
+            },
+            {
+              "ticker": "NTPC",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SBIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SUNPHARMA",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.15
+            },
+            {
+              "ticker": "TITAN",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            }
+          ]
+        },
+        "3": {
+          "recommended": false,
+          "num_stocks": 12,
+          "stocks": [
+            {
+              "ticker": "SUNPHARMA",
+              "weight": 0.15,
+              "current_price": 1970.0,
+              "sector": "Healthcare"
+            },
+            {
+              "ticker": "COALINDIA",
+              "weight": 0.140665634,
+              "current_price": 390.95,
+              "sector": "Energy"
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "weight": 0.1267839455,
+              "current_price": 10550.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "weight": 0.1255969774,
+              "current_price": 2146.3,
+              "sector": "Telecom"
+            },
+            {
+              "ticker": "M&M",
+              "weight": 0.1069534432,
+              "current_price": 3500.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "ICICIBANK",
+              "weight": 0.05,
+              "current_price": 1685.1,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "weight": 0.05,
+              "current_price": 5732.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "TITAN",
+              "weight": 0.05,
+              "current_price": 4715.0,
+              "sector": "Consumer"
+            },
+            {
+              "ticker": "NTPC",
+              "weight": 0.05,
+              "current_price": 335.35,
+              "sector": "Utilities"
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "weight": 0.05,
+              "current_price": 939.4,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "SBIN",
+              "weight": 0.05,
+              "current_price": 1164.5,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HINDALCO",
+              "weight": 0.05,
+              "current_price": 927.3,
+              "sector": "Materials"
+            }
+          ],
+          "actions": [
+            {
+              "ticker": "APOLLOHOSP",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "AXISBANK",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1267839455
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1255969774
+            },
+            {
+              "ticker": "BPCL",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "COALINDIA",
+              "action": "HOLD",
+              "previous_weight": 0.15,
+              "current_weight": 0.140665634
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "HINDALCO",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "ICICIBANK",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "M&M",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1069534432
+            },
+            {
+              "ticker": "NTPC",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SBIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SUNPHARMA",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.15
+            },
+            {
+              "ticker": "TITAN",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            }
+          ]
+        },
+        "4": {
+          "recommended": false,
+          "num_stocks": 12,
+          "stocks": [
+            {
+              "ticker": "SUNPHARMA",
+              "weight": 0.15,
+              "current_price": 1970.0,
+              "sector": "Healthcare"
+            },
+            {
+              "ticker": "COALINDIA",
+              "weight": 0.140665634,
+              "current_price": 390.95,
+              "sector": "Energy"
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "weight": 0.1267839455,
+              "current_price": 10550.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "weight": 0.1255969774,
+              "current_price": 2146.3,
+              "sector": "Telecom"
+            },
+            {
+              "ticker": "M&M",
+              "weight": 0.1069534432,
+              "current_price": 3500.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "ICICIBANK",
+              "weight": 0.05,
+              "current_price": 1685.1,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "weight": 0.05,
+              "current_price": 5732.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "TITAN",
+              "weight": 0.05,
+              "current_price": 4715.0,
+              "sector": "Consumer"
+            },
+            {
+              "ticker": "NTPC",
+              "weight": 0.05,
+              "current_price": 335.35,
+              "sector": "Utilities"
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "weight": 0.05,
+              "current_price": 939.4,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "SBIN",
+              "weight": 0.05,
+              "current_price": 1164.5,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HINDALCO",
+              "weight": 0.05,
+              "current_price": 927.3,
+              "sector": "Materials"
+            }
+          ],
+          "actions": [
+            {
+              "ticker": "APOLLOHOSP",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "AXISBANK",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1267839455
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1255969774
+            },
+            {
+              "ticker": "BPCL",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "COALINDIA",
+              "action": "HOLD",
+              "previous_weight": 0.15,
+              "current_weight": 0.140665634
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "HINDALCO",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "ICICIBANK",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "M&M",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1069534432
+            },
+            {
+              "ticker": "NTPC",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SBIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SUNPHARMA",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.15
+            },
+            {
+              "ticker": "TITAN",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            }
+          ]
+        },
+        "5": {
+          "recommended": true,
+          "num_stocks": 12,
+          "stocks": [
+            {
+              "ticker": "SUNPHARMA",
+              "weight": 0.15,
+              "current_price": 1970.0,
+              "sector": "Healthcare"
+            },
+            {
+              "ticker": "COALINDIA",
+              "weight": 0.140665634,
+              "current_price": 390.95,
+              "sector": "Energy"
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "weight": 0.1267839455,
+              "current_price": 10550.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "weight": 0.1255969774,
+              "current_price": 2146.3,
+              "sector": "Telecom"
+            },
+            {
+              "ticker": "M&M",
+              "weight": 0.1069534432,
+              "current_price": 3500.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "ICICIBANK",
+              "weight": 0.05,
+              "current_price": 1685.1,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "weight": 0.05,
+              "current_price": 5732.0,
+              "sector": "Automobile"
+            },
+            {
+              "ticker": "TITAN",
+              "weight": 0.05,
+              "current_price": 4715.0,
+              "sector": "Consumer"
+            },
+            {
+              "ticker": "NTPC",
+              "weight": 0.05,
+              "current_price": 335.35,
+              "sector": "Utilities"
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "weight": 0.05,
+              "current_price": 939.4,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "SBIN",
+              "weight": 0.05,
+              "current_price": 1164.5,
+              "sector": "Financials"
+            },
+            {
+              "ticker": "HINDALCO",
+              "weight": 0.05,
+              "current_price": 927.3,
+              "sector": "Materials"
+            }
+          ],
+          "actions": [
+            {
+              "ticker": "APOLLOHOSP",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "AXISBANK",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "BAJAJ-AUTO",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1267839455
+            },
+            {
+              "ticker": "BHARTIARTL",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1255969774
+            },
+            {
+              "ticker": "BPCL",
+              "action": "DROP",
+              "previous_weight": 0.05,
+              "current_weight": 0.0
+            },
+            {
+              "ticker": "COALINDIA",
+              "action": "HOLD",
+              "previous_weight": 0.15,
+              "current_weight": 0.140665634
+            },
+            {
+              "ticker": "HEROMOTOCO",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "HINDALCO",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "ICICIBANK",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "M&M",
+              "action": "TRIM",
+              "previous_weight": 0.15,
+              "current_weight": 0.1069534432
+            },
+            {
+              "ticker": "NTPC",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SBIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SHRIRAMFIN",
+              "action": "HOLD",
+              "previous_weight": 0.05,
+              "current_weight": 0.05
+            },
+            {
+              "ticker": "SUNPHARMA",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.15
+            },
+            {
+              "ticker": "TITAN",
+              "action": "PICK",
+              "previous_weight": 0.0,
+              "current_weight": 0.05
+            }
+          ]
+        }
+      }
     }
   ],
-  "updated_at": "2026-11-30T20:00:45+05:30"
+  "updated_at": "2026-12-01T21:41:26+00:00"
 }
